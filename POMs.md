@@ -1,6 +1,6 @@
 ##Parent Pom Structure
 
-Every project naturally has its own pom. If there are no compelling reasons to do otherwise, each of these POMs will have the POM of its superordinate repository as parent. They will have the `jcore-parent-pom` as their parent, e.g.:
+Every project naturally has its own pom. If there are no compelling reasons to do otherwise, each of these POMs will have the POM of its superordinate repository as parent. They will have the `jcore-parent-pom` as their parent, i.e.:
 
 ```
 JCoRe Parent Pom (jcore-parent)
