@@ -1,3 +1,10 @@
-###Welcome to the JCoRe Base wiki!
+###Welcome to the JCoRe Wiki!
 
-Please see the contents on the right side.
+(*Please see the contents on the right side.*)  
+
+The JULIE Lab Component Repository (JCoRe) is an open software repository for full-scale natural language processing based on the UIMA middleware framework. JCoRe offers a broad range of text analytics (mostly) for English-language scientific abstracts and full-text articles, especially for the biology domain.  
+
+This Wiki assumes you are only interested in using our tools as is to build NLP **Pipelines**. (There is also a [developer's manual](http://link.to.jcore.parent.pom.wiki) if you want to partake in active development of JCoRe.) However, if you encounter bugs or such when running our tools, feel free to report them by [opening an issue](http://link.to.projects.issue.page).  
+There are basically two ways you can plug together a JCoRe NLP **Pipeline**:  
+* **Declarative Approach**: using UIMA's CPE that declaratively outlines a pipeline
+* **Programmatic Approach**: writing JAVA code that programmatically describes a pipeline
