@@ -1,7 +1,7 @@
 ### NLP Pipelines
 
-General UIMA Pipeline:  
+<u>General UIMA Pipeline</u>:  
 ![UIMA Pipeline](https://github.com/JULIELab/jcore-misc/blob/master/jcore-wiki/uima.png)
 
-Specific Instantiation of a JCoRe Named Entity Recognition Pipeline:  
+<u>Specific Instantiation of a JCoRe Named Entity Recognition Pipeline</u>:  
 ![NER Pipeline](https://github.com/JULIELab/jcore-misc/blob/master/jcore-wiki/ner.png)
